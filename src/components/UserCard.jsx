@@ -17,9 +17,9 @@ function UserCard() {
     return (
       <div>
         <div className="card">
-          <h2>Имя: {savedName}</h2>
+          <h2>Имя: {savedName} </h2>
           <h3>{tag}</h3>
-          <p>Возраст: {savedAge}</p>
+          <p> Возраст: {savedAge}</p>
           <form onSubmit={handler}>
               <input
                 value={inputName}
