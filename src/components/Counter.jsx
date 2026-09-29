@@ -5,7 +5,7 @@ function Counter() {
     return (
         <>
         <div className="counter">
-            <p>грррпонедельник {count}</p>
+            <p>#грррпонедельник {count}</p>
             <button onClick={() => useCount(count + 1)}>Клик</button>
         </div>
         </>

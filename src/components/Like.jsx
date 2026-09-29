@@ -5,7 +5,7 @@ function Like() {
 
     return (
       <div className="next-steps">
-        {count} <button onClick={() => setCount(count + 1)}>👍</button>
+        {count} <button onClick={() => setCount(count + 1)}>❤️</button>
       </div>
     );
 }
