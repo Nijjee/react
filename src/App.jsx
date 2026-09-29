@@ -3,10 +3,10 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import Message from './components/Messages.jsx'
 import UserCard from './components/UserCard.jsx'
 import Counter from './components/Counter.jsx'
 import PostForm from './components/PostForm.jsx'
+import Post from './components/Post.jsx'
 
 function App() {
   const [posts, setPosts] = useState([
@@ -26,15 +26,7 @@ function App() {
       <h3>Лента новостей</h3>
       <div className='card-holder'>
         {posts.map(post => (
-          <div key={post.id} className="post-card">
-            <div className="post-header">
-              <strong>{post.author}</strong>
-            </div>
-            <p className="post-text">{post.text}</p>
-            <div className="post-footer">
-              <span>❤️ {post.likes}</span>
-            </div>
-          </div>
+          <Post key={post.id} author={post.author} text={post.text} likes={post.likes} />
         ))}
       </div>
       <Counter />
