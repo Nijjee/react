@@ -1,4 +1,4 @@
-function Post({ author, text, likes }) {
+function Post({ author, text, likes, onLike, onDelete }) {
   return (
     <div className="post-card">
       <div className="post-header">
@@ -6,7 +6,8 @@ function Post({ author, text, likes }) {
       </div>
       <p className="post-text">{text}</p>
       <div className="post-footer">
-        <span>❤️ {likes}</span>
+        <button onClick={onLike}>❤️ {likes}</button>
+        <button className="delete-btn" onClick={onDelete}>Удалить</button>
       </div>
     </div>
   );
