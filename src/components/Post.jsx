@@ -1,16 +1,27 @@
-function Post({ author, text, likes, onLike, onDelete }) {
-  return (
-    <div className="post-card">
-      <div className="post-header">
-        <strong>{author}</strong>
-      </div>
-      <p className="post-text">{text}</p>
-      <div className="post-footer">
-        <button onClick={onLike}>❤️ {likes}</button>
-        <button className="delete-btn" onClick={onDelete}>Удалить</button>
-      </div>
-    </div>
-  );
+import Actions from "./Actions";
+
+function Post({ author, title, text, onDelete, id }) {
+    return (
+        <div>
+            <article className="post">
+                <div>
+                    <h2>{title}</h2>
+                    {onDelete && (
+                        <button
+                            className="delete-button"
+                            onClick={() => onDelete(id)}>
+                            Удалить
+                        </button>
+                    )}
+                </div>
+                <p className="post-text">{text}</p>
+                <p className="post-author">Автор: {author}</p>
+
+                <Actions />
+
+            </article>
+        </div>
+    )
 }
 
 export default Post;
